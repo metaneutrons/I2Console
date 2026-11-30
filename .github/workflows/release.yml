@@ -265,7 +265,7 @@ jobs:
           name: payloads
           path: dist
 
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       - name: Cosign keyless, one bundle per payload
         env:
@@ -313,7 +313,7 @@ jobs:
           name: signed
           path: dist
 
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       - name: Expected set, signatures, attestations, checksums
         id: inventory
@@ -525,7 +525,7 @@ jobs:
           name: release-assets
           path: dist
 
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
 
       - name: Attach to the draft
         env:
